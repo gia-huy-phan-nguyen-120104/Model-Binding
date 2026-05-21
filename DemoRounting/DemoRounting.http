@@ -1,0 +1,6 @@
+@DemoRounting_HostAddress = http://localhost:5030
+
+GET {{DemoRounting_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
